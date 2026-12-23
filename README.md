@@ -11,5 +11,6 @@ It is quite easy actually.
 Just copy/edit example-systemd-service.sh
 Edit the variables you need and, if you want, edit the systemd service template
 Run the command to make it executable for Linux "sudo chmod +x example-systemd-service.sh"
+MAKE SURE YOU RAN THE OTHER SH FILE FOR MAKING QEMU COMMAND.
 Run the sh file as sudo.
 It will make a service and tell you the name of the service.
