@@ -2,6 +2,8 @@
 clear
 # Full QEMU directory path (not needed if you launch in the path)
 PATH="/home/user/vms/win10"
+# VM Name
+NAME=win10
 # Type of QEMU System
 SYSTEM="x86_64"
 # Which type of machine, pc or q35. You can also add some arguments.
@@ -39,6 +41,6 @@ BIOS="$PATH/OVMF.fd"
 VNC=":12"
 
 # The command is generated here, feel free to change the template.
-QEMUCMD="qemu-system-$SYSTEM -M $MACHINE -cpu $CPU -smp $SMP -m $MEM -accel $ACCEL -drive file=$DRIVE -nic $NIC -monitor $MONITOR -cdrom $CDROM -audiodev $AUDIO $DEVICE $EXTRA -bios $BIOS -vnc $VNC"
+QEMUCMD="qemu-system-$SYSTEM -M $MACHINE -name $NAME -cpu $CPU -smp $SMP -m $MEM -accel $ACCEL -drive file=$DRIVE -nic $NIC -monitor $MONITOR -cdrom $CDROM -audiodev $AUDIO $DEVICE $EXTRA -bios $BIOS -vnc $VNC"
 echo $QEMUCMD > qemucmd.log
 echo $QEMUCMD
