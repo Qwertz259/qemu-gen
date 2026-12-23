@@ -1,9 +1,9 @@
 # Example is made from https://computernewb.com/wiki/QEMU/Guests/Windows_10
 clear
-# Full QEMU directory path (not needed if you launch in the path)
-PATH="/home/user/vms/win10"
-# VM Name
+# Name of VM
 NAME=win10
+# Full QEMU directory path (not needed if you launch in the path)
+PATH="/home/user/vms/$NAME"
 # Type of QEMU System
 SYSTEM="x86_64"
 # Which type of machine, pc or q35. You can also add some arguments.
