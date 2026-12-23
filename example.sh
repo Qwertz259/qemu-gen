@@ -20,7 +20,7 @@ ACCEL="kvm"
 # Drive file with arguments (example is for qcow2 drives). IO Uring is the best for Linux.
 DRIVE="$PATH/a.qcow2,format=qcow2,if=virtio,cache=none,aio=io_uring"
 # Devices needed in the VM.
-DEVICE="-device usb-tablet -device virtio-gpu -device ich9-intel-hda -device hda-output,audiodev=snd0"
+DEVICE="-device qemu-xhci -device usb-tablet -device virtio-gpu -device ich9-intel-hda -device hda-output,audiodev=snd0"
 # Network config (for -netdev)
 NETDEV="user,id=wifi -device e1000,netdev=wifi"
 # Optional, Set MAC Address
