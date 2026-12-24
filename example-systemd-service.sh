@@ -4,13 +4,13 @@ dir="/home/user/qemu-gen"
 # Your VM name for differentiating the services
 vm="win10"
 # Service name
-service_name="qemu@$NAME"
-QEMU_PARAMS=$(cat "$PATH/qemucmd.log" | tr '\n' ' ' | sed 's/\\ / /g' | xargs)
+service_name="qemu@$vm"
+QEMU_PARAMS=$(cat "$dir/qemucmd.log" | tr '\n' ' ' | sed 's/\\ / /g' | xargs)
 
 # Makes the service.
 cat <<EOF > "/etc/systemd/system/$service_name.service
 [Unit]
-Description=QEMU VM $NAME
+Description=QEMU VM $vm
 After=network.target
 
 [Service]
